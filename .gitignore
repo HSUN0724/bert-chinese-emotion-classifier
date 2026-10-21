@@ -1,0 +1,5 @@
+# 模型檔過大（超過 GitHub 100 MB 單檔上限）
+bert_emotion_model/
+
+__pycache__/
+bert_emotion_model_v2/
