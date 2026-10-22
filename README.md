@@ -21,7 +21,7 @@
 ## 專案結構
 
 ```text
-NLP1/
+NLP-HW1/
 ├── data.csv                         # 資料集（Chinese_Multi-Emotion_Dialogue_Dataset）
 ├── bert_finetune_multiclass.py      # v1：3 epochs
 ├── bert_finetune_multiclass_v2.py   # v2：10 epochs
@@ -35,8 +35,8 @@ NLP1/
 ## 執行方式
 
 ```bash
-git clone https://github.com/HSUN0724/NLP.git
-cd NLP/NLP1
+git clone https://github.com/HSUN0724/NLP-HW1.git
+cd NLP-HW1
 pip install -r requirements.txt
 python bert_finetune_multiclass.py      # v1，模型存到 bert_emotion_model/
 python bert_finetune_multiclass_v2.py   # v2，模型存到 bert_emotion_model_v2/
