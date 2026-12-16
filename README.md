@@ -4,18 +4,6 @@
 > 程式：`bert_finetune_multiclass.py`（v1）、`bert_finetune_multiclass_v2.py`（v2）
 > 輸出模型：`./bert_emotion_model`（v1）、`./bert_emotion_model_v2`（v2）
 
-## 專案亮點
-
-| 項目 | 內容 |
-| --- | --- |
-| 任務 | 中文對話的 8 類語調分類（平淡、開心、關切、憤怒、驚奇、悲傷、厭惡、疑問） |
-| 成果 | 測試集準確率 **89.18%**（4,159 筆資料，依類別 8:2 分層切分） |
-| 實驗 | 比較 3 與 10 個 epoch：10 個 epoch 在第 3 個 epoch 後過擬合，準確率沒有提升（89.06%），保留 3 個 epoch 的模型 |
-| 技術 | Python · PyTorch · Hugging Face Transformers · scikit-learn |
-| 訓練環境 | NVIDIA RTX 5050 Laptop GPU（8 GB），10 個 epoch 約 4 分鐘 |
-
-> 專案背景：AI 課程 NLP 單元的實作題目，完成後整理成可獨立重現的專案（附完整訓練紀錄與評估）。
-
 ## 資料來源與授權
 
 本專案使用的 `data.csv` 取自 Hugging Face 資料集：
